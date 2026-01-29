@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    
+}
+li,h1,ul{
+    display: inline;
+}
+ul{
+    margin-left: 60%;
+}
+li{
+    color: gray;
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+    
+}
+input{
+    padding: 15px;
+    width: 60%;
+    
+}
+.b{
+    padding: 50px;
+    text-align: center;
+}
+.box1{
+    border-color: black;
+    border-width: 4px;
+    border-style: solid;
+    border-radius: 5px;
+    display: inline-block;
+    width: 200px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+.box2{
+    border-color: black;
+    border-width: 3px;
+    border-style: solid;
+    display: inline-block;
+    width: 193px;
+    border-radius: 5px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+.box3{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 4px;
+    display: inline-block;
+    width: 200px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+.c{
+    text-align: center;
+}
+.box1:hover{
+    background-color: black;
+    color: azure;
+}
+.box2:hover{
+    background-color: black;
+    color: azure;
+}
+.box3:hover{
+    background-color: black;
+    color: azure;
+}
+.about{
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+.d{
+    padding: 20px;
+}
+.f{
+    background-color: black;
+    color: azure;
+}
